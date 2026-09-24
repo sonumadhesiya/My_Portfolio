@@ -4,12 +4,12 @@ import './Projects.css';
 const projects = [
   {
     id: 'ar-automations',
-    title: 'AR Automations',
+    title: 'Ritual Testnet Wallet',
     description:
-      'A professional business automation website built with modern web technologies. Features a fully responsive UI, smooth animations, and comprehensive information about automation services offered by AR Automations.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'Responsive Design'],
-    live: 'https://arautomations.com/',
-    github: null,
+      'A Web3 wallet application built with React and ethers.js that enables users to connect their MetaMask wallet and interact with the Ritual Testnet. It provides a simple interface for wallet connectivity, blockchain transactions, and testnet interactions.',
+    tech: ['React.js', 'CSS', 'JavaScript', 'ethers.js', 'MetaMask', 'Ritual Testnet'],
+    live: 'https://ritual-testnet-dywl.vercel.app/',
+    github: 'https://github.com/sonumadhesiya',
     gradient: 'linear-gradient(135deg, #00d4ff20, #3b82f620)',
     accentColor: '#00d4ff',
     emoji: '🤖',
